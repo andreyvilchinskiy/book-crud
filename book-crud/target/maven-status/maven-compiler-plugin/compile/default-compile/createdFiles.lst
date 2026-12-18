@@ -1,0 +1,13 @@
+com\example\bookcrud\dao\impl\BookDaoImpl$ConnectionProvider.class
+com\example\bookcrud\model\Genre.class
+com\example\bookcrud\ui\MainView.class
+com\example\bookcrud\service\BookService.class
+com\example\bookcrud\dao\impl\BookDaoImpl.class
+com\example\bookcrud\Main.class
+com\example\bookcrud\db\Database.class
+com\example\bookcrud\Launcher.class
+com\example\bookcrud\dao\BookDao.class
+com\example\bookcrud\model\Book.class
+com\example\bookcrud\ui\BookFormDialog$1.class
+com\example\bookcrud\service\ValidationException.class
+com\example\bookcrud\ui\BookFormDialog.class

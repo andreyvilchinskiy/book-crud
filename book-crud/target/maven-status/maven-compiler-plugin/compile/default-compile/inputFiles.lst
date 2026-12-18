@@ -1,0 +1,11 @@
+D:\Колледж\java\book-crud\src\main\java\com\example\bookcrud\dao\BookDao.java
+D:\Колледж\java\book-crud\src\main\java\com\example\bookcrud\dao\impl\BookDaoImpl.java
+D:\Колледж\java\book-crud\src\main\java\com\example\bookcrud\db\Database.java
+D:\Колледж\java\book-crud\src\main\java\com\example\bookcrud\Launcher.java
+D:\Колледж\java\book-crud\src\main\java\com\example\bookcrud\Main.java
+D:\Колледж\java\book-crud\src\main\java\com\example\bookcrud\model\Book.java
+D:\Колледж\java\book-crud\src\main\java\com\example\bookcrud\model\Genre.java
+D:\Колледж\java\book-crud\src\main\java\com\example\bookcrud\service\BookService.java
+D:\Колледж\java\book-crud\src\main\java\com\example\bookcrud\service\ValidationException.java
+D:\Колледж\java\book-crud\src\main\java\com\example\bookcrud\ui\BookFormDialog.java
+D:\Колледж\java\book-crud\src\main\java\com\example\bookcrud\ui\MainView.java
